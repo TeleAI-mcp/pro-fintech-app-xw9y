@@ -1,2 +1,3 @@
-# pro-fintech-app-xw9y
-A financial technology application for modern development workflows
+# Pro Fintech App Xw9Y
+
+A financial technology application for modern development workflows.
